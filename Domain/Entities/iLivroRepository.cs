@@ -8,7 +8,11 @@ namespace Domain.Entities
 {
     public interface ILivroRepository
     {
-        Task AddAsync(Livro livro);
+        Task<Livro> ObterPorId(int id);
+        Task Adicionar(Livro livro);
+        Task Atualizar(Livro livro);
         Task<IEnumerable<Livro>> GetAllAsync();
+        Task Apagar(Livro livro);
+
     }
 }

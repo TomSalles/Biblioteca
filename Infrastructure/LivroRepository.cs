@@ -19,9 +19,29 @@ namespace Infrastructure
             await _context.SaveChangesAsync();
         }
 
+        public Task Adicionar(Livro livro)
+        {
+            throw new NotImplementedException();
+        }
+
+        public Task Atualizar(Livro livro)
+        {
+            throw new NotImplementedException();
+        }
+
         public async Task<IEnumerable<Livro>> GetAllAsync()
         {
             return await _context.Livros.ToListAsync();
+        }
+
+        public Task<Livro> ObterPorId(Guid id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public Task<Livro> Apagar(Livro livro)
+        {
+            throw new NotImplementedException();
         }
     }
 
