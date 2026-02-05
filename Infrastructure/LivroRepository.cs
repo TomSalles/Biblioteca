@@ -1,11 +1,6 @@
 ﻿using Biblioteca.Infrastructure.Data;
 using Domain.Entities;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Infrastructure
 {
@@ -20,13 +15,13 @@ namespace Infrastructure
 
         public async Task AddAsync(Livro livro)
         {
-            _context.Livro.Add(livro);
+            _context.Livros.Add(livro);
             await _context.SaveChangesAsync();
         }
 
         public async Task<IEnumerable<Livro>> GetAllAsync()
         {
-            return await _context.Livro.ToListAsync();
+            return await _context.Livros.ToListAsync();
         }
     }
 
